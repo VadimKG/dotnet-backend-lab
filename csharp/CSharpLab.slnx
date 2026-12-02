@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/00-Intro/">
+    <Project Path="00-Intro/Chapter01.Intro.csproj" />
+  </Folder>
   <Folder Name="/01-Basics/">
     <Project Path="01-Basics/Basics.csproj" />
   </Folder>

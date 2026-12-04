@@ -5,4 +5,7 @@
   <Folder Name="/01-Basics/">
     <Project Path="01-Basics/Basics.csproj" />
   </Folder>
+  <Folder Name="/Abramyan/">
+    <Project Path="Begin/Begin.csproj" Id="3b883a3a-2f3f-49d3-b939-c20cbda6cde3" />
+  </Folder>
 </Solution>

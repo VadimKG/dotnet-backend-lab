@@ -1,5 +1,5 @@
 ﻿Console.Write("Purchase amount: ");
-string input = Console.ReadLine();
+string input = Console.ReadLine()!;
 
 if (!decimal.TryParse(input, out decimal amount) || amount <= 0)
 {

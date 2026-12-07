@@ -107,4 +107,15 @@ public class Program
 
         Console.WriteLine($"Sum = {Math.Pow(first, 2) + Math.Pow(second, 2)}\nDifference = {Math.Pow(first, 2) - Math.Pow(second, 2)}\nProduct = {Math.Pow(first, 2) * Math.Pow(second, 2)}\nQuotient = {Math.Pow(first, 2) / Math.Pow(second, 2)}");
     }
+
+    public static void Begin11()
+    {
+        Console.Write("Input 1 number: ");
+        double first = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input 2 number: ");
+        double second = double.Parse(Console.ReadLine()!);
+
+        Console.WriteLine($"Sum = {Math.Abs(first) + Math.Abs(second)}\nDifference = {Math.Abs(first) - Math.Abs(second)}\nProduct = {Math.Abs(first) * Math.Abs(second)}\nQuotient = {Math.Abs(first) / Math.Abs(second)}");
+    }
 }

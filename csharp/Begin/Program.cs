@@ -1,4 +1,5 @@
-﻿using System.Runtime.ExceptionServices;
+﻿using System.Diagnostics;
+using System.Runtime.ExceptionServices;
 using System.Security.Cryptography;
 
 namespace Begin;
@@ -151,5 +152,21 @@ public class Program
             double S2 = p * Math.Pow(R2, 2);
             Console.WriteLine($"S1 = {S1}\nS2 = {S2}\nS3 = {S1 - S2}");
         }
+    }
+
+    public static void Begin14()
+    {
+        Console.Write("L = ");
+        double L = double.Parse(Console.ReadLine()!);
+
+        double p = 3.14;
+        double R = L / (2 * p);
+
+        Console.WriteLine($"R = {R}\n S = {p * Math.Pow(R, 2)}");
+    }
+
+    public static void Begin15()
+    {
+        //Console.Write();
     }
 }

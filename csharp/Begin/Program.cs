@@ -167,6 +167,22 @@ public class Program
 
     public static void Begin15()
     {
-        //Console.Write();
+        Console.Write("Input S: ");
+        double S = double.Parse(Console.ReadLine()!);
+
+        double p = 3.14;
+        double R = Math.Sqrt(S / p);
+        Console.WriteLine($"L = {2 * p * R}\n D = {2 * R}");
+    }
+
+    public static void Begin16()
+    {
+        Console.Write("Input x1: ");
+        double x1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input x2: ");
+        double x2 = double.Parse(Console.ReadLine()!);
+
+        Console.WriteLine($"Result = {Math.Abs(x2 - x1)}");
     }
 }

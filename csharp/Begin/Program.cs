@@ -185,4 +185,18 @@ public class Program
 
         Console.WriteLine($"Result = {Math.Abs(x2 - x1)}");
     }
+
+    public static void Begin17()
+    {
+        Console.Write("Input A: ");
+        double A = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B: ");
+        double B = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input C: ");
+        double C = double.Parse(Console.ReadLine()!);
+
+        Console.WriteLine($"AC = {C - A}\nBC = {C - B}\nAC + BC = {(C - A) + (C - B)}");
+    }
 }

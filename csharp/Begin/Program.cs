@@ -8,7 +8,7 @@ public class Program
 {
     public static void Main()
     {
-        Begin19();
+        Begin23();
     }
 
     public static void Begin1()
@@ -283,5 +283,40 @@ public class Program
         double c = Math.Sqrt(Math.Pow((x3 - x1), 2) + Math.Pow((y3 - y1), 2));
         double p = 0.5 * (a + b + c);
         Console.WriteLine($"P = {a + b + c}\nS = {Math.Sqrt(p * (p - a) * (p - b) * (p - c))}");
+    }
+
+    public static void Begin22()
+    {
+        int A = 1;
+        int B = 2;
+        int C;
+
+        C = B;
+        B = A;
+        A = C;
+
+        Console.WriteLine($"A = {A}\nB = {B}");
+        return;
+    }
+
+    public static void Begin23()
+    {
+        Console.Write("Input A: ");
+        double A = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B: ");
+        double B = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input C: ");
+        double C = double.Parse(Console.ReadLine()!);
+
+        double E = C;
+
+        C = B;
+        B = A;
+        A = E;
+
+        Console.WriteLine($"A = {A}\nB = {B}\nC = {C}");
+        return;
     }
 }

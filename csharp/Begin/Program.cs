@@ -199,4 +199,27 @@ public class Program
 
         Console.WriteLine($"AC = {C - A}\nBC = {C - B}\nAC + BC = {(C - A) + (C - B)}");
     }
+
+    public static void Begin18()
+    {
+        Console.Write("Input A: ");
+        double A = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B: ");
+        double B = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input C: ");
+        double C = double.Parse(Console.ReadLine()!);
+
+        if (!((A <= C && C <= B) || (B <= C && C <= A)))
+        {
+            Console.WriteLine("C should be between A and B");
+            return;
+        }
+
+        double AC = Math.Abs(C - A);
+        double BC = Math.Abs(C - B);
+        Console.WriteLine($"The product of AC and BC: {AC * BC}");
+        
+    }
 }

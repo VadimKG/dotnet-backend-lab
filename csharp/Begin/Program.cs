@@ -8,7 +8,7 @@ public class Program
 {
     public static void Main()
     {
-        Begin13();
+        Begin19();
     }
 
     public static void Begin1()
@@ -220,6 +220,24 @@ public class Program
         double AC = Math.Abs(C - A);
         double BC = Math.Abs(C - B);
         Console.WriteLine($"The product of AC and BC: {AC * BC}");
-        
+    }
+
+    public static void Begin19()
+    {
+        Console.Write("Input x1: ");
+        double x1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input y1: ");
+        double y1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input x2: ");
+        double x2 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input y2: ");
+        double y2 = double.Parse(Console.ReadLine()!);
+
+        double a = Math.Abs(x2 - x1);
+        double b = Math.Abs(y2 - y1);
+        Console.WriteLine($"P = {2 * (a + b)}\nS = {a * b}");
     }
 }

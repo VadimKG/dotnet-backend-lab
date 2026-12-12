@@ -256,6 +256,7 @@ public class Program
         double y2 = double.Parse(Console.ReadLine()!);
 
         Console.WriteLine($"Distance = {Math.Sqrt(Math.Pow((x1 - x2), 2) + Math.Pow((y2 - y1), 2))}");
+        return;
     }
 
     public static void Begin21()

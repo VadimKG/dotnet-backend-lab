@@ -349,4 +349,13 @@ public class Program
         double y = 3 * Math.Pow(x, 6) - 6 * Math.Pow(x, 2) - 7;
         Console.WriteLine($"y = {y}");
     }
+
+    public static void Begin26()
+    {
+        Console.Write("Input x: ");
+        double x = double.Parse(Console.ReadLine()!);
+
+        double y = 4 * Math.Pow(x - 3, 6) - 7 * Math.Pow(x - 3, 3) + 2;
+        Console.WriteLine($"y = {y}");
+    }
 }

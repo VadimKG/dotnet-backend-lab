@@ -364,9 +364,34 @@ public class Program
         Console.Write("Input A: ");
         double A = double.Parse(Console.ReadLine()!);
 
+        A = A * A;
+        Console.WriteLine($"A^2 = {A}");
+
+        A = A * A;
+        Console.WriteLine($"A^4 = {A}");
+
+        A = A * A;
+        Console.WriteLine($"A^8 = {A}");
+    }
+
+    public static void Begin28()
+    {
+        Console.Write("Input A: ");
+        double A = double.Parse(Console.ReadLine()!);
+
         double A2 = A * A;
-        double A4 = A2 * A2;
-        double A8 = A4 * A4;
-        Console.WriteLine($"A^2 = {A2}\nA^4 = {A4}\nA^8 = {A8}");
+        Console.WriteLine($"A^2 = {A2}");
+
+        A = A2 * A;
+        Console.WriteLine($"A^3 = {A}");
+
+        A = A * A2;
+        Console.WriteLine($"A^5 = {A}");
+
+        A2 = A * A;
+        Console.WriteLine($"A^10 = {A}");
+
+        A = A2 * A;
+        Console.WriteLine($"A^15 = {A}");
     }
 }

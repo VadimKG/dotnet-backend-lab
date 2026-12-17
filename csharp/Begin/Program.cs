@@ -8,7 +8,7 @@ public class Program
 {
     public static void Main()
     {
-        Begin23();
+        Begin27();
     }
 
     public static void Begin1()
@@ -357,5 +357,16 @@ public class Program
 
         double y = 4 * Math.Pow(x - 3, 6) - 7 * Math.Pow(x - 3, 3) + 2;
         Console.WriteLine($"y = {y}");
+    }
+
+    public static void Begin27()
+    {
+        Console.Write("Input A: ");
+        double A = double.Parse(Console.ReadLine()!);
+
+        double A2 = A * A;
+        double A4 = A2 * A2;
+        double A8 = A4 * A4;
+        Console.WriteLine($"A^2 = {A2}\nA^4 = {A4}\nA^8 = {A8}");
     }
 }

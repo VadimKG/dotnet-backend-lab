@@ -8,7 +8,7 @@ public class Program
 {
     public static void Main()
     {
-        Begin27();
+        Begin29();
     }
 
     public static void Begin1()
@@ -393,5 +393,22 @@ public class Program
 
         A = A2 * A;
         Console.WriteLine($"A^15 = {A}");
+    }
+
+    public static void Begin29()
+    {
+        Console.Write("Input α: ");
+        double alpha = double.Parse(Console.ReadLine()!);
+
+        const double pi = 3.14;
+        if(alpha > 0 && alpha < 360)
+        {
+            double rad = alpha * (pi / 180);
+            Console.WriteLine($"Rad: {rad}");
+        }
+        else
+        {
+            Console.WriteLine("Invalid input. Please enter a value between 0 and 360.");
+        }
     }
 }

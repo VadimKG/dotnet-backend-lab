@@ -438,4 +438,13 @@ public class Program
         double t_c = (t_f - 32) * 5 / 9;
         Console.WriteLine($"T = {t_c}");
     }
+
+    public static void Begin32()
+    {
+        Console.WriteLine("Input: T");
+        double t_c = double.Parse(Console.ReadLine()!);
+
+        double t_f = (t_c * 9) / 5 + 32;
+        Console.WriteLine($"T = {t_f}");
+    }
 }

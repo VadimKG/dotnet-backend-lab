@@ -429,4 +429,13 @@ public class Program
             Console.WriteLine("Invalid input. Please enter a value between 0 and 2π.");
         }
     }
+
+    public static void Begin31()
+    {
+        Console.WriteLine("Input T: ");
+        double t_f = double.Parse(Console.ReadLine()!);
+
+        double t_c = (t_f - 32) * 5 / 9;
+        Console.WriteLine($"T = {t_c}");
+    }
 }

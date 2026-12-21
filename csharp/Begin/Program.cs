@@ -8,7 +8,7 @@ public class Program
 {
     public static void Main()
     {
-        Begin29();
+        Begin34();
     }
 
     public static void Begin1()
@@ -432,7 +432,7 @@ public class Program
 
     public static void Begin31()
     {
-        Console.WriteLine("Input T: ");
+        Console.Write("Input T: ");
         double t_f = double.Parse(Console.ReadLine()!);
 
         double t_c = (t_f - 32) * 5 / 9;
@@ -441,10 +441,47 @@ public class Program
 
     public static void Begin32()
     {
-        Console.WriteLine("Input: T");
+        Console.Write("Input T:");
         double t_c = double.Parse(Console.ReadLine()!);
 
         double t_f = (t_c * 9) / 5 + 32;
         Console.WriteLine($"T = {t_f}");
+    }
+
+    public static void Begin33()
+    {
+        Console.Write("Input kg: ");
+        double x = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input price: ");
+        double price = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input y kg: ");
+        double y = double.Parse(Console.ReadLine()!);
+
+        double one_kg = price / x;
+        double y_kg = y * price  / x;
+        Console.WriteLine($"For 1kg: {one_kg}\nFor {y}kg: {y_kg}");
+    }
+
+    public static void Begin34()
+    {
+        Console.Write("Input X: ");
+        double x_kg = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input A: ");
+        double a_price = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input Y: ");
+        double y_kg = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B: ");
+        double b_price = double.Parse(Console.ReadLine()!);
+
+        double one_kg_xa = a_price / x_kg;
+        double one_kg_yb = b_price / y_kg;
+        double ratio = one_kg_xa / one_kg_yb;
+
+        Console.WriteLine($"1 kg of X costs: {one_kg_xa}\n1 kg of Y costs: {one_kg_yb}\nX is {ratio} times more expensive than Y");
     }
 }

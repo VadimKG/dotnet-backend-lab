@@ -523,4 +523,22 @@ public class Program
         double result = S + T * (V1 + V2);
         Console.WriteLine($"Result = {result}");
     }
+
+    public static void Begin37()
+    {
+        Console.Write("Input V1: ");
+        double v1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input V2: ");
+        double v2 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input S: ");
+        double S = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input T: ");
+        double T = double.Parse(Console.ReadLine()!);
+
+        double result = Math.Abs(S - T * (v1 + v2));
+        Console.WriteLine($"Result: {result}");
+    }
 }

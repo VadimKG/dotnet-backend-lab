@@ -541,4 +541,22 @@ public class Program
         double result = Math.Abs(S - T * (v1 + v2));
         Console.WriteLine($"Result: {result}");
     }
+
+    public static void Begin38()
+    {
+        Console.Write("Input A: ");
+        double a = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B: ");
+        double b = double.Parse(Console.ReadLine()!);
+
+        if (a == 0)
+        {
+            Console.WriteLine("A cannot be zero.");
+            return;
+        }
+
+        double x = -b / a;
+        Console.WriteLine($"x: {x}");
+    }
 }

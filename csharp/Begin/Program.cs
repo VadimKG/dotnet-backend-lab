@@ -1,5 +1,6 @@
 ﻿using System.Diagnostics;
 using System.Runtime.ExceptionServices;
+using System.Runtime.Intrinsics.X86;
 using System.Security.Cryptography;
 
 namespace Begin;
@@ -582,5 +583,32 @@ public class Program
         double x2 = (-b - Math.Sqrt(d)) / (2 * a);
 
         Console.WriteLine(x1 > x2 ? $"x2 = {x2}\nx1 = {x1}" : $"x1 = {x1}\nx2 = {x2}");
+    }
+
+    public static void Begin40()
+    {
+        Console.Write("Input A1: ");
+        double a1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B1: ");
+        double b1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input C1: ");
+        double c1 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input A2: ");
+        double a2 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input B2: ");
+        double b2 = double.Parse(Console.ReadLine()!);
+
+        Console.Write("Input C2: ");
+        double c2 = double.Parse(Console.ReadLine()!);
+
+        double d = a1 * b2 - a2 * b1;
+        double x = (c1 * b2 - c2 * b1) / d;
+        double y = (a1 * c2 - a2 * c1) / d;
+
+        Console.WriteLine($"x = {x}\ny = {y}");
     }
 }

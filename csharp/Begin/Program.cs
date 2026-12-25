@@ -9,7 +9,7 @@ public class Program
 {
     public static void Main()
     {
-        Begin34();
+        Begin40();
     }
 
     public static void Begin1()

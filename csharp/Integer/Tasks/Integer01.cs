@@ -7,6 +7,6 @@ public static class Integer01
         Console.Write("Input L: ");
         int l = int.Parse(Console.ReadLine()!);
 
-        Console.WriteLine(l / 100);
+        Console.WriteLine($"Result: {l / 100}");
     }
 }

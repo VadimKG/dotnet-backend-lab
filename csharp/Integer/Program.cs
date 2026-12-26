@@ -13,6 +13,9 @@ public static class Program
         {
             case 1: Integer01.Run(); break;
             case 2: Integer02.Run(); break;
+            case 3: Integer03.Run(); break;
+            case 4: Integer04.Run(); break;
+            case 5: Integer05.Run(); break;
             default: Console.WriteLine("Unknown task."); break;
         }
     }

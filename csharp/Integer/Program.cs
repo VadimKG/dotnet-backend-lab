@@ -25,6 +25,7 @@ public static class Program
             case 12: Integer12.Run(); break;
             case 13: Integer13.Run(); break;
             case 14: Integer14.Run(); break;
+            case 15: Integer15.Run(); break;
             default: Console.WriteLine("Unknown task."); break;
         }
     }

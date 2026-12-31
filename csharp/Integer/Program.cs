@@ -34,6 +34,7 @@ public static class Program
             case 21: Integer21.Run(); break;
             case 22: Integer22.Run(); break;
             case 23: Integer23.Run(); break;
+            case 24: Integer24.Run(); break;
             default: Console.WriteLine("Unknown task."); break;
         }
     }

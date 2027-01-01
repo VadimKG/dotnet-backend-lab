@@ -7,7 +7,7 @@ public static class Integer26
         Console.Write("Input K: ");
         int k = int.Parse(Console.ReadLine()!);
 
-        int day = k + 1 % 7;
+        int day = (k + 1) % 7;
         day = day == 0 ? 7 : day;
 
         //Console.WriteLine($"Number of the day: {day}");

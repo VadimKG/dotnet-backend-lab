@@ -40,7 +40,7 @@ public static class Program
             case 27: Integer27.Run(); break;
             case 28: Integer28.Run(); break;
             case 29: Integer29.Run(); break;
-            //case 30: Integer30.Run(); break;
+            case 30: Integer30.Run(); break;
             default: Console.WriteLine("Unknown task."); break;
         }
     }
